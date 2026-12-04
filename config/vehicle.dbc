@@ -1,0 +1,15 @@
+VERSION ""
+
+BO_ 256 EngineData: 8 ECU_Engine
+ SG_ EngineRPM : 0|16@1+ (0.25,0) [0|16383.75] "rpm" Gateway
+ SG_ CoolantTemp : 16|8@1+ (1,-40) [-40|215] "degC" Gateway
+ SG_ EngineOverheat : 24|1@1+ (1,0) [0|1] "" Gateway
+
+BO_ 512 VehicleSpeed: 8 ECU_ABS
+ SG_ SpeedKph : 0|16@1+ (0.01,0) [0|655.35] "km/h" Gateway
+ SG_ BrakePressed : 16|1@1+ (1,0) [0|1] "" Gateway
+
+BO_ 768 BatteryStatus: 8 ECU_BMS
+ SG_ BatteryVoltage : 7|16@0+ (0.1,0) [0|6553.5] "V" Gateway
+ SG_ BatteryTemp : 23|8@0- (1,0) [-128|127] "degC" Gateway
+

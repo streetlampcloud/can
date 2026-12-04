@@ -1,0 +1,34 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/timeout_monitor.hpp
+chrono
+-
+cstdint
+-
+string
+-
+unordered_map
+-
+
+/home/lamps/can-gateway/src/timeout_monitor.cpp
+timeout_monitor.hpp
+/home/lamps/can-gateway/src/timeout_monitor.hpp
+ctime
+-
+fstream
+-
+iomanip
+-
+iostream
+-
+sstream
+-
+vector
+-
+

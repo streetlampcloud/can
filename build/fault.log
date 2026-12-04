@@ -1,0 +1,12 @@
+[2026-12-01 14:54:42] [FAULT] CAN_ID=0x200 (VehicleSpeed) 周期报文超时丢失! 已中断 2008ms (阈值 2000ms)
+[2026-12-01 14:54:42] [FAULT] CAN_ID=0x100 (EngineData) 周期报文超时丢失! 已中断 2008ms (阈值 2000ms)
+[2026-12-01 14:55:10] [RECOVERED] CAN_ID=0x100 (EngineData) 通信已恢复正常
+[2026-12-01 14:55:31] [FAULT] CAN_ID=0x100 (EngineData) 周期报文超时丢失! 已中断 2008ms (阈值 2000ms)
+[2026-12-01 15:59:24] [FAULT] CAN_ID=0x200 (VehicleSpeed) 周期报文超时丢失! 已中断 2007ms (阈值 2000ms)
+[2026-12-01 15:59:24] [FAULT] CAN_ID=0x100 (EngineData) 周期报文超时丢失! 已中断 2007ms (阈值 2000ms)
+[2026-12-01 15:59:34] [RECOVERED] CAN_ID=0x100 (EngineData) 通信已恢复正常
+[2026-12-01 15:59:36] [FAULT] CAN_ID=0x100 (EngineData) 周期报文超时丢失! 已中断 2008ms (阈值 2000ms)
+[2026-12-01 16:11:06] [RECOVERED] CAN_ID=0x200 (VehicleSpeed) 通信已恢复正常
+[2026-12-01 16:11:08] [RECOVERED] CAN_ID=0x100 (EngineData) 通信已恢复正常
+[2026-12-01 16:11:08] [FAULT] CAN_ID=0x200 (VehicleSpeed) 周期报文超时丢失! 已中断 2083ms (阈值 2000ms)
+[2026-12-01 16:11:10] [FAULT] CAN_ID=0x100 (EngineData) 周期报文超时丢失! 已中断 2009ms (阈值 2000ms)
