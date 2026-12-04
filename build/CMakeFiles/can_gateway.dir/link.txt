@@ -1,1 +1,0 @@
-/usr/bin/c++     CMakeFiles/can_gateway.dir/src/main.cpp.o CMakeFiles/can_gateway.dir/src/dbc_parser.cpp.o CMakeFiles/can_gateway.dir/src/socket_can.cpp.o CMakeFiles/can_gateway.dir/src/rule_engine.cpp.o CMakeFiles/can_gateway.dir/src/timeout_monitor.cpp.o CMakeFiles/can_gateway.dir/src/eth_bridge.cpp.o  -o can_gateway 
